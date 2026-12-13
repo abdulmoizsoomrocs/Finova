@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Environment
+.env
+!.env.example
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Databases / model artifacts
+*.db
+ml/saved_brain.pkl
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
